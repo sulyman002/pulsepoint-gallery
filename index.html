@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PULSEPOINT — Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">PULSEPOINT</div>
+    <p class="tagline">A curated visual experience</p>
+  </header>
+  <nav class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="architecture">Architecture</button>
+    <button class="filter-btn" data-filter="abstract">Abstract</button>
+    <button class="filter-btn" data-filter="portrait">Portrait</button>
+  </nav>
+
+  <main class="gallery" id="gallery">
+
+    <div class="gallery-item" data-category="nature" data-index="0">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Mountain Landscape" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Mountain Serenity</span>
+          <span class="img-cat">Nature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="architecture" data-index="1">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" alt="Modern Architecture" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Glass & Steel</span>
+          <span class="img-cat">Architecture</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="abstract" data-index="2">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&q=80" alt="Abstract Art" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Color Theory</span>
+          <span class="img-cat">Abstract</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="portrait" data-index="3">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Portrait" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">In Shadow</span>
+          <span class="img-cat">Portrait</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="nature" data-index="4">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Forest" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Ancient Forest</span>
+          <span class="img-cat">Nature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="architecture" data-index="5">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1555992828-ca4dbe41d294?w=800&q=80" alt="Corridor" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Infinite Hall</span>
+          <span class="img-cat">Architecture</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="abstract" data-index="6">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Abstract" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Fluid Motion</span>
+          <span class="img-cat">Abstract</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="nature" data-index="7">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=800&q=80" alt="Ocean" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Deep Waters</span>
+          <span class="img-cat">Nature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="portrait" data-index="8">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Man Portrait" loading="lazy"/>
+        <div class="overlay">
+          <span class="img-title">Contemplation</span>
+          <span class="img-cat">Portrait</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">&#8592;</button>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next">&#8594;</button>
+
+    <div class="lb-content">
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lb-img" />
+      </div>
+      <div class="lb-info">
+        <span class="lb-title" id="lb-title"></span>
+        <span class="lb-cat" id="lb-cat"></span>
+        <span class="lb-counter" id="lb-counter"></span>
+      </div>
+    </div>
+  </div>
+  <div class="lb-backdrop" id="lb-backdrop"></div>
+
+
+  <script src="gallery.js"></script>
+</body>
+</html>
